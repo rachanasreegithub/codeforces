@@ -1,0 +1,5 @@
+n = int(input())
+people = list(map(int,input().split()))
+mx = max(people)
+money = sum(mx-i for i in people)
+print(money)
